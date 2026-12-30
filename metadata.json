@@ -1,0 +1,6 @@
+{
+  "name": "Encore",
+  "description": "A live concert rhythm game where you play drums, bass, keys, and guitar in time with the music to keep the crowd happy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
